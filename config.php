@@ -2,7 +2,7 @@
 // 네이버 SMTP 설정
 $smtp_host = 'smtp.naver.com';
 $smtp_port = 587;
-$smtp_username = 'gyblog0308@naver.com';
-$smtp_password = '6xkPEJ-/M9A#j8-';
-$smtp_from_email = 'gyblog0308@naver.com';
-$smtp_from_name = 'CNU Airline'; 
+$smtp_username = getenv('SMTP_USERNAME');
+$smtp_password = getenv('SMTP_PASSWORD');
+$smtp_from_email = getenv('SMTP_USERNAME');
+$smtp_from_name = 'CNU Airline';
